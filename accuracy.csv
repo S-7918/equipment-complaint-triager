@@ -1,0 +1,24 @@
+id,prompt_version,valid_json,attempts,pred_equipment,exp_equipment,eq_match,pred_urgency,exp_urgency,urg_match,pred_hospital,exp_hospital,hosp_match,pred_next_action,exp_next_action,action_match,record_exact_match
+1,v2,True,1,Siemens Magnetom MRI scanner,Siemens Magnetom MRI Scanner,True,High,High,True,St. John's Medical Center,St. John's Medical Center,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,True
+2,v2,True,1,B-Braun Perfusor Infusion Pump,B-Braun Perfusor Infusion Pump,True,Medium,Critical,False,KMC Manipal,KMC Manipal,True,Remote Diagnostics & Triage,Escalate to Clinical Safety Team,False,False
+3,v2,True,1,Mobile X-ray Machine,Mobile X-Ray Machine,True,Low,Low,True,Sunrise Clinic,Sunrise Clinic,True,Schedule Routine Maintenance,Schedule Routine Maintenance,True,True
+4,v2,True,1,GE Voluson E10 Ultrasound,GE Voluson E10 Ultrasound,True,Medium,Medium,True,Cloudnine Hospital,Cloudnine Hospital,True,Remote Diagnostics & Triage,Remote Diagnostics & Triage,True,True
+5,v2,True,1,Maquet Servo-U Ventilator,Maquet Servo-U Ventilator,True,Critical,Critical,True,Rainbow Children's Hospital,Rainbow Children's Hospital,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,True
+6,v2,True,1,Zoll R Series defibrillator,Zoll R Series Defibrillator,True,Critical,Critical,True,Narayana Health,Narayana Health,True,Escalate to Clinical Safety Team,Escalate to Clinical Safety Team,True,True
+7,v2,True,1,Unknown,Lab Centrifuge,False,Low,Low,True,Aster CMI,Aster CMI,True,Schedule Routine Maintenance,Schedule Routine Maintenance,True,False
+8,v2,True,1,Fresenius 4008S Dialysis Machine,Fresenius 4008S Dialysis Machine,True,Medium,High,False,Fortis Bannerghatta,Fortis Bannerghatta,True,Remote Diagnostics & Triage,Dispatch Field Engineer Immediately,False,False
+9,v2,True,1,Unknown,Unknown,True,Low,Low,True,Unknown,Unknown,True,Request Additional Information,Request Additional Information,True,True
+10,v2,True,1,Olympus CV-190 Endoscopy Processor,Olympus CV-190 Endoscopy Processor,True,Medium,Medium,True,Sakra World Hospital,Sakra World Hospital,True,Remote Diagnostics & Triage,Remote Diagnostics & Triage,True,True
+11,v2,True,1,Anesthesia workstation,Anesthesia Workstation,True,High,Critical,False,Victoria Hospital,Victoria Hospital,True,Dispatch Field Engineer Immediately,Escalate to Clinical Safety Team,False,False
+12,v2,True,1,Mindray patient monitor,Mindray Patient Monitor,True,Medium,Medium,True,Baptist Hospital,Baptist Hospital,True,Remote Diagnostics & Triage,Remote Diagnostics & Triage,True,True
+13,v2,True,1,Autoclave Sterilizer,Autoclave Sterilizer,True,High,High,True,Sparsh Hospital,Sparsh Hospital,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,True
+14,v2,True,1,Hydraulic Exam Table,Hydraulic Exam Table,True,Low,Low,True,Father Muller Hospital,Father Muller Hospital,True,Schedule Routine Maintenance,Schedule Routine Maintenance,True,True
+15,v2,True,1,Philips Azurion C-arm,Philips Azurion Cath Lab C-Arm,False,High,High,True,Jayadeva Institute,Jayadeva Institute,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,False
+16,v2,True,1,Roche Cobas Blood Gas Analyzer,Roche Cobas Blood Gas Analyzer,True,Medium,High,False,Ramaiah Memorial,Ramaiah Memorial,True,Remote Diagnostics & Triage,Dispatch Field Engineer Immediately,False,False
+17,v2,True,1,ECG machine,ECG Machine,True,Medium,Low,False,Metro Polyclinic,Metro Polyclinic,True,Remote Diagnostics & Triage,Schedule Routine Maintenance,False,False
+18,v2,True,1,Baxter Syringe Pump,Baxter Syringe Pump,True,High,Critical,False,BGS Global Hospital,BGS Global Hospital,True,Dispatch Field Engineer Immediately,Escalate to Clinical Safety Team,False,False
+19,v2,True,1,CT scanner,CT Scanner,True,Medium,High,False,Columbia Asia,Columbia Asia,True,Remote Diagnostics & Triage,Dispatch Field Engineer Immediately,False,False
+20,v2,True,1,Unknown,Unknown,True,Low,Low,True,Unknown,Unknown,True,Request Additional Information,Request Additional Information,True,True
+,,,,,,,,,,,,,,,,
+OVERALL_FIELD_ACCURACY,80.00% (64/80),,,,,,,,,,,,,,,
+OVERALL_EXACT_RECORD_ACCURACY,55.00% (11/20),,,,,,,,,,,,,,,

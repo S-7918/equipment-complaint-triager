@@ -1,0 +1,24 @@
+id,prompt_version,valid_json,attempts,pred_equipment,exp_equipment,eq_match,pred_urgency,exp_urgency,urg_match,pred_hospital,exp_hospital,hosp_match,pred_next_action,exp_next_action,action_match,record_exact_match
+1,v1,True,1,Siemens Magnetom MRI scanner,Siemens Magnetom MRI Scanner,True,Critical,High,False,St. John's Medical Center,St. John's Medical Center,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,False
+2,v1,True,1,Infusion pump B-Braun Perfusor,B-Braun Perfusor Infusion Pump,False,High,Critical,False,KMC Manipal,KMC Manipal,True,Dispatch Field Engineer Immediately,Escalate to Clinical Safety Team,False,False
+3,v1,True,1,mobile X-ray machine,Mobile X-Ray Machine,True,Low,Low,True,Sunrise Clinic,Sunrise Clinic,True,Schedule Routine Maintenance,Schedule Routine Maintenance,True,True
+4,v1,True,1,GE Voluson E10 ultrasound probe,GE Voluson E10 Ultrasound,True,Medium,Medium,True,Cloudnine Hospital,Cloudnine Hospital,True,Remote Diagnostics & Triage,Remote Diagnostics & Triage,True,True
+5,v1,True,1,Maquet Servo-U ventilator,Maquet Servo-U Ventilator,True,Critical,Critical,True,Rainbow Children's Hospital,Rainbow Children's Hospital,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,True
+6,v1,True,1,Zoll R Series defibrillator,Zoll R Series Defibrillator,True,Critical,Critical,True,Narayana Health,Narayana Health,True,Dispatch Field Engineer Immediately,Escalate to Clinical Safety Team,False,False
+7,v1,True,1,centrifuge,Lab Centrifuge,True,Low,Low,True,Aster CMI,Aster CMI,True,Schedule Routine Maintenance,Schedule Routine Maintenance,True,True
+8,v1,True,1,Fresenius 4008S dialysis machine,Fresenius 4008S Dialysis Machine,True,Critical,High,False,Fortis Bannerghatta,Fortis Bannerghatta,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,False
+9,v1,True,1,Unknown,Unknown,True,High,Low,False,Unknown,Unknown,True,Request Additional Information,Request Additional Information,True,False
+10,v1,True,1,Olympus CV-190 endoscopy processor,Olympus CV-190 Endoscopy Processor,True,High,Medium,False,Sakra World Hospital,Sakra World Hospital,True,Dispatch Field Engineer Immediately,Remote Diagnostics & Triage,False,False
+11,v1,True,1,Anesthesia workstation,Anesthesia Workstation,True,Critical,Critical,True,Victoria Hospital,Victoria Hospital,True,Dispatch Field Engineer Immediately,Escalate to Clinical Safety Team,False,False
+12,v1,True,1,Mindray patient monitor,Mindray Patient Monitor,True,High,Medium,False,Baptist Hospital,Baptist Hospital,True,Remote Diagnostics & Triage,Remote Diagnostics & Triage,True,False
+13,v1,True,1,Autoclave sterilizer,Autoclave Sterilizer,True,Critical,High,False,Sparsh Hospital,Sparsh Hospital,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,False
+14,v1,True,1,hydraulic exam table,Hydraulic Exam Table,True,Low,Low,True,Father Muller Hospital,Father Muller Hospital,True,Schedule Routine Maintenance,Schedule Routine Maintenance,True,True
+15,v1,True,1,Philips Azurion cath lab C-arm,Philips Azurion Cath Lab C-Arm,True,High,High,True,Jayadeva Institute,Jayadeva Institute,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,True
+16,v1,True,1,Roche Cobas blood gas analyzer,Roche Cobas Blood Gas Analyzer,True,High,High,True,Ramaiah Memorial,Ramaiah Memorial,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,True
+17,v1,True,1,ECG machine,ECG Machine,True,Medium,Low,False,Metro Polyclinic,Metro Polyclinic,True,Remote Diagnostics & Triage,Schedule Routine Maintenance,False,False
+18,v1,True,1,Baxter syringe pump,Baxter Syringe Pump,True,Critical,Critical,True,BGS Global Hospital,BGS Global Hospital,True,Dispatch Field Engineer Immediately,Escalate to Clinical Safety Team,False,False
+19,v1,True,1,CT scanner,CT Scanner,True,Critical,High,False,Columbia Asia,Columbia Asia,True,Dispatch Field Engineer Immediately,Dispatch Field Engineer Immediately,True,False
+20,v1,True,2,Unknown,Unknown,True,Medium,Low,False,Unknown Hospital,Unknown,True,Request Additional Information,Request Additional Information,True,False
+,,,,,,,,,,,,,,,,
+OVERALL_FIELD_ACCURACY,78.75% (63/80),,,,,,,,,,,,,,,
+OVERALL_EXACT_RECORD_ACCURACY,35.00% (7/20),,,,,,,,,,,,,,,
